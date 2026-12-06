@@ -4,3 +4,5 @@ dist/
 .DS_Store
 backend/data/db.json
 frontend/.env
+node_modules
+vi
